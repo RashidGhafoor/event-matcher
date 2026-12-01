@@ -1,0 +1,11 @@
+id,name,venue,venue_city,start_utc,status
+SM-4401,Dolphins vs Chargers,Hard Rock Stadium,Miami Gardens,2026-12-13T18:00:00Z,scheduled
+SM-4402,Miami vs Clemson,Hard Rock Stadium,Miami Gardens,2026-12-12T20:30:00Z,scheduled
+SM-4409,Chargers at Dolphins,Hard Rock Stadium,Miami Gardens,2026-12-13 13:00:00,scheduled
+SM-5501,Yankees vs Red Sox,Yankee Stadium,Bronx,2026-12-15T18:05:00Z,scheduled
+SM-5502,Boston Red Sox vs New York Yankees,Fenway Park,Boston,2026-12-17T00:10:00Z,scheduled
+SM-6601,Knicks at Bulls,United Center,Chicago,2026-12-11T01:30:00Z,postponed
+SM-6602,Bulls vs Knicks,United Center,Chicago,2026-12-12T01:30:00Z,scheduled
+SM-7701,Rams vs 49ers,Sofi Stadium,Inglewood,2026-12-21T00:25:00Z,scheduled
+SM-8801,Denver Nuggets vs Phoenix Suns,Ball Arena,Denver,2026-12-19T02:00:00Z,scheduled
+SM-9901,New York Liberty vs Connecticut Sun - Finals Game 3,Madison Square Garden,New York,2026-12-23T00:30:00Z,scheduled

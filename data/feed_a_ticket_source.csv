@@ -1,0 +1,11 @@
+listing_id,title,venue_name,event_datetime_local,timezone,status
+TS-101,Los Angeles Chargers at Miami Dolphins,Hard Rock Stadium,2026-12-13 13:00,America/New_York,scheduled
+TS-102,Miami Hurricanes vs Clemson Tigers,Hard Rock Stadium,2026-12-12 15:30,America/New_York,scheduled
+TS-201,New York Yankees vs Boston Red Sox,Yankee Stadium,2026-12-15 13:05,America/New_York,scheduled
+TS-202,New York Yankees vs Boston Red Sox,Yankee Stadium,2026-12-15 19:05,America/New_York,scheduled
+TS-203,Boston Red Sox vs New York Yankees,Fenway Park,2026-12-16 19:10,America/New_York,scheduled
+TS-301,Chicago Bulls vs New York Knicks,United Center,2026-12-10 19:30,America/Chicago,postponed
+TS-401,San Francisco 49ers at Los Angeles Rams,SoFi Stadium,2026-12-20 16:25,America/Los_Angeles,scheduled
+TS-501,Denver Nuggets vs Phoenix Suns,Ball Arena,2026-12-18 19:00,America/Denver,scheduled
+TS-601,Holiday Concert: Miami Nights,Hard Rock Stadium,2026-12-13 20:00,America/New_York,scheduled
+TS-701,Conference Finals Game 3,Madison Square Garden,2026-12-22 19:30,America/New_York,scheduled
